@@ -1,5 +1,9 @@
 # Adrenal Nodule Clinic Navigator
 
+> **Explore the current application:** [Open the app](https://cs620-uw-surgery.vercel.app/chat) · [Current shared source code](https://github.com/cs620-UW-Surgery/cs620-UW-Surgery) · [Project showcase](https://github.com/Lattelicious)
+>
+> This repository preserves my original prototype. Development continued in the shared repository linked above, which contains the newer collaborative application.
+
 Patient-facing web app that explains typical adrenal nodule workups, testing instructions, and scheduling/cost navigation. It provides general education only and includes safety escalation for red flags.
 
 ## Stack
